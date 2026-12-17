@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["D5L9G2XWA9.cn.dearkey.ios"],
+        "components": [{ "/": "/wechat/*" }]
+      }
+    ]
+  }
+}
