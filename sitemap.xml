@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://dearkey.cn/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://dearkey.cn/privacy.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://dearkey.cn/privacy-en.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://dearkey.cn/privacy.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://dearkey.cn/privacy-en.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://dearkey.cn/terms-en.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://dearkey.cn/refunds-en.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://dearkey.cn/ai-safety-en.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://dearkey.cn/ai-safety-en.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://dearkey.cn/credits.html</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
 </urlset>
